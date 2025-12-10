@@ -1,0 +1,256 @@
+/* --- RESET Y FUENTES --- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  background-color: #f0f2f5; /* Gris muy suave de fondo */
+  color: #333;
+}
+
+/* --- LAYOUT PRINCIPAL (DASHBOARD) --- */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* --- SIDEBAR (MENÚ LATERAL) --- */
+.sidebar {
+  width: 260px;
+  background-color: #1a1a1a; /* Negro corporativo */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+}
+
+.logo-area {
+  margin-bottom: 40px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 20px;
+}
+
+.logo-area h2 {
+  color: #e60012; /* ROJO COCA-COLA/LYG */
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.user-info {
+  background-color: #333;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.user-role {
+  color: #aaa;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 5px;
+  display: block;
+}
+
+.btn-logout {
+  background-color: transparent;
+  border: 1px solid #555;
+  color: #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 100%;
+}
+
+.btn-logout:hover {
+  background-color: #e60012;
+  border-color: #e60012;
+  color: white;
+}
+
+/* --- ÁREA DE CONTENIDO PRINCIPAL --- */
+.main-content {
+  margin-left: 260px; /* Mismo ancho que el sidebar */
+  padding: 40px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* --- TARJETAS (CARDS) --- */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-left: 5px solid transparent;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.card.open { border-left-color: #3498db; } /* Azul para abiertos */
+.card.resolved { border-left-color: #27ae60; } /* Verde para resueltos */
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.card-desc {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* --- BADGES (ETIQUETAS) --- */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+}
+.badge.critica { background-color: #e74c3c; }
+.badge.alta { background-color: #e67e22; }
+.badge.media { background-color: #f1c40f; color: #333; }
+.badge.baja { background-color: #3498db; }
+
+/* --- FORMULARIOS --- */
+.form-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+  max-width: 800px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border 0.3s;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* --- BOTONES --- */
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary { background-color: #e60012; color: white; width: 100%; }
+.btn-primary:hover { background-color: #c0000f; }
+
+.btn-success { background-color: #27ae60; color: white; }
+.btn-success:hover { background-color: #219150; }
+
+.btn-danger { background-color: white; color: #e74c3c; border: 1px solid #e74c3c; padding: 5px 10px; }
+.btn-danger:hover { background-color: #e74c3c; color: white; }
+
+.btn-action { font-size: 13px; padding: 8px 15px; }
+
+/* --- PANELES ESPECIALES --- */
+.admin-toolbar {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.report-box {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.tech-notes {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+/* --- ESTILOS DEL DASHBOARD KPI --- */
+.kpi-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kpi-card h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #7f8c8d;
+  text-transform: uppercase;
+}
+
+.kpi-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.chart-container {
+  flex: 1.5; /* Ocupa más espacio que las tarjetas */
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  min-width: 300px;
+}
